@@ -13,3 +13,17 @@
 
 # Dependency directories (remove the comment below to include it)
 # vendor/
+
+cloudeng-glean.code-workspace
+*.swp
+.gograph/
+.graphifyignore
+graphify-out/
+code_review.md
+.agents/
+.mcp.json
+CLAUDE.md
+GEMINI.md
+go.work
+go.work.sum
+
