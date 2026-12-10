@@ -28,7 +28,7 @@ func main() {
 	yamlSpec, cmds := cmdspecs.Spec()
 	cmdset := runnercmd.NewCmdSet(yamlSpec, cmds, &GlobalFlagValues)
 	cmdset.WithMain(func(ctx context.Context, cmdRunner func(ctx context.Context) error) error {
-		cmdspecs.GlobalExecOpts = GlobalFlagValues.CmdExecOptions()
+		cmdspecs.GlobalExecOpts = GlobalFlagValues.CmdRunnerOptions()
 		cmdspecs.DatasourceConfigFile = GlobalFlagValues.DatasourceConfigFile
 		return cmdRunner(ctx)
 	})

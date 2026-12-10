@@ -20,8 +20,11 @@ type Flags struct {
 ### Methods
 
 ```go
-func (f *Flags) CmdExecOptions() []cmdexec.Option
+func (f *Flags) CmdRunnerOptions() []cmdrunner.Option
 ```
+CmdRunnerOptions returns the cmdrunner options implied by the flags.
+With --dry-run the commands are printed, preceded by their working directory
+if it is not the current one, rather than run.
 
 
 
