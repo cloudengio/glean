@@ -26,7 +26,7 @@ type Flags struct {
 // --dry-run the commands are printed, preceded by their working directory
 // if it is not the current one, rather than run.
 func (f *Flags) CmdRunnerOptions() []cmdrunner.Option {
-	var exec cmdrunner.Executor = cmdrunner.NewOSExecutor()
+	var exec cmdrunner.Executor = cmdrunner.NewProcessRunner()
 	if f.DryRun {
 		exec = cmdrunner.NewDryRunExecutor(announce(os.Stdout))
 	}
