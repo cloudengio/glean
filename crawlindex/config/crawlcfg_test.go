@@ -32,7 +32,7 @@ const crawlsSpec = `
 
 func TestCrawlConfig(t *testing.T) {
 	var crawl config.Crawl
-	if err := cmdyaml.ParseConfigString(crawlsSpec, &crawl); err != nil {
+	if err := cmdyaml.ParseConfigs(&crawl, []byte(crawlsSpec)); err != nil {
 		t.Fatal(err)
 	}
 

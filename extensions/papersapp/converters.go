@@ -15,9 +15,9 @@ import (
 	"cloudeng.io/glean/crawlindex/config"
 	"cloudeng.io/glean/crawlindex/converters"
 	"cloudeng.io/glean/gleansdk"
+	"cloudeng.io/webapi/clients/papersapp"
+	"cloudeng.io/webapi/clients/papersapp/papersappsdk"
 	"cloudeng.io/webapi/operations"
-	"cloudeng.io/webapi/papersapp"
-	"cloudeng.io/webapi/papersapp/papersappsdk"
 )
 
 type docConverter struct {

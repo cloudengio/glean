@@ -53,7 +53,7 @@ func (ds Datasources) Register(ctx context.Context, values interface{}, args []s
 
 func (ds Datasources) ShowConfig(ctx context.Context, _ interface{}, args []string) error {
 	var cfg config.Datasources
-	if err := cmdyaml.ParseConfigFile(ctx, args[0], &cfg); err != nil {
+	if err := cmdyaml.ParseConfigFiles(ctx, &cfg, args[0]); err != nil {
 		return err
 	}
 	buf, err := yaml.Marshal(cfg)

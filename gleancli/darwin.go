@@ -17,7 +17,7 @@ import (
 	"cloudeng.io/logging/ctxlog"
 	"cloudeng.io/macos/keychain/plugin"
 	"cloudeng.io/security/keys/keychain/plugins"
-	"github.com/oasdiff/yaml"
+	"gopkg.in/yaml.v3"
 )
 
 func platformSpecificConfig() cmds.PlatformSpecificConfig {
@@ -40,11 +40,14 @@ func (m *macosConfig) RegisterGlobalFlags(cmdset *subcmd.CommandSetYAML) {
 }
 
 func (m *macosConfig) InitContext(ctx context.Context) (context.Context, error) {
-	logger := m.LoggingConfig().NewLoggerMust()
+	logger := m.LoggingConfig().NewLoggerMust(nil)
 	ctx = ctxlog.WithLogger(ctx, logger.Logger)
 	ims := keys.NewInMemoryKeyStore()
-	cfg := m.Config()
-	fs := plugins.NewFS(cfg.Binary, cfg)
+	cfg, err := m.Config()
+	if err != nil {
+		return nil, err
+	}
+	fs := plugins.NewFS(cfg.Binary, false, cfg)
 	contents, err := fs.ReadFileCtx(ctx, m.Name)
 	if err == nil {
 		if err := yaml.Unmarshal(contents, ims); err != nil {

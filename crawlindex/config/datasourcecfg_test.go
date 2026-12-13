@@ -44,7 +44,7 @@ const datasourcesSpec = `- datasource: static-corpus
 
 func TestDataSource(t *testing.T) {
 	var ds []config.Datasource
-	if err := cmdyaml.ParseConfigString(datasourcesSpec, &ds); err != nil {
+	if err := cmdyaml.ParseConfigs(&ds, []byte(datasourcesSpec)); err != nil {
 		t.Fatal(err)
 	}
 
