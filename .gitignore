@@ -14,13 +14,13 @@
 # Dependency directories (remove the comment below to include it)
 # vendor/
 
-
 *.DS_Store
 .vscode
 go.work
 go.work.sum
 .*.swp
 
+cloudeng-glean.code-workspace
 .gograph/
 .graphifyignore
 graphify-out/
@@ -30,6 +30,5 @@ code_review.md
 CLAUDE.md
 GEMINI.md
 
-cloudeng-glean.code-workspace
 gleancli/gleancli
 gleancli/gleancli-cache/
