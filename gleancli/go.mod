@@ -20,7 +20,6 @@ require (
 	cloudeng.io/security v0.0.0-20261213005701-54057fd3561a
 	cloudeng.io/sync v0.0.14-0.20261211200254-402a023bdfa8
 	cloudeng.io/webapi/operations v0.0.0-20261207154434-839a8a2d9bd3
-	github.com/oasdiff/yaml v0.1.3
 	gopkg.in/yaml.v3 v3.0.1
 )
 
@@ -84,7 +83,6 @@ require (
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/oapi-codegen/runtime v1.10.0 // indirect
-	github.com/oasdiff/yaml3 v0.0.16 // indirect
 	github.com/oklog/ulid/v2 v2.1.2 // indirect
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
