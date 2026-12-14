@@ -12,7 +12,7 @@ require (
 
 require (
 	cloudeng.io/algo v0.0.0-20261213005701-54057fd3561a // indirect
-	cloudeng.io/aws v0.0.0-20261211211349-08fbb3faa68f // indirect
+	cloudeng.io/aws v0.0.0-20261213174708-6377a556e96f // indirect
 	cloudeng.io/errors v0.0.14-0.20261211200254-402a023bdfa8 // indirect
 	cloudeng.io/glean/gleansdk v0.0.0-20261210192043-5497e9eadebe // indirect
 	cloudeng.io/logging v0.0.0-20261213005701-54057fd3561a // indirect
@@ -23,7 +23,6 @@ require (
 	cloudeng.io/sys v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/text v0.0.16-0.20261211200254-402a023bdfa8 // indirect
 	cloudeng.io/types v0.0.0-20261213005701-54057fd3561a // indirect
-	github.com/aws/smithy-go v1.30.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect

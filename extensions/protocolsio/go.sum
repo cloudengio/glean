@@ -1,7 +1,6 @@
 cloudeng.io/algo v0.0.0-20261213005701-54057fd3561a h1:VNyQUg722D8HmXqPudElCukhGuLTpXNKotGl661vZxU=
 cloudeng.io/algo v0.0.0-20261213005701-54057fd3561a/go.mod h1:N09rv/FG6DMPz5phIlsWmn8oEr9QM28pVGgqXJg8nxs=
-cloudeng.io/aws v0.0.0-20261211211349-08fbb3faa68f h1:Y/S42nOqZD0NqMDFVzF3ztSpoijdbVN2gMYdCRjp1yE=
-cloudeng.io/aws v0.0.0-20261211211349-08fbb3faa68f/go.mod h1:89rv7glPqoHYirvn70ej+zUK7+HoZ0DDsTgWEwgiJ2k=
+cloudeng.io/aws v0.0.0-20261213174708-6377a556e96f h1:q85RV25P+ueE+fZu+BoXgzXd9KxAqa2uslR8Oj8Ts44=
 cloudeng.io/cmdutil v0.0.0-20261213005701-54057fd3561a h1:xqqt7dDN+Z7BjCmAV15MYe+nhLIupDuveNuF0y9BxN4=
 cloudeng.io/cmdutil v0.0.0-20261213005701-54057fd3561a/go.mod h1:/aOVzLVaeJmAkPD4yV3LjqvTQ/2ZOQ3Z6DE6YhlyW38=
 cloudeng.io/debug v0.0.0-20260527194618-4cb6d4558850 h1:gUar3YNqSdi+uvszdB44uBuutJnWWZX1lzAzlT/Y0IA=

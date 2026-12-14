@@ -14,7 +14,7 @@ require (
 
 require (
 	cloudeng.io/algo v0.0.0-20261213005701-54057fd3561a // indirect
-	cloudeng.io/aws v0.0.0-20261211211349-08fbb3faa68f // indirect
+	cloudeng.io/aws v0.0.0-20261213174708-6377a556e96f // indirect
 	cloudeng.io/errors v0.0.14-0.20261211200254-402a023bdfa8 // indirect
 	cloudeng.io/logging v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/net v0.0.0-20261213005701-54057fd3561a // indirect
@@ -25,7 +25,6 @@ require (
 	cloudeng.io/text v0.0.16-0.20261211200254-402a023bdfa8 // indirect
 	cloudeng.io/types v0.0.0-20261213005701-54057fd3561a // indirect
 	github.com/apapsch/go-jsonmerge/v2 v2.0.0 // indirect
-	github.com/aws/smithy-go v1.30.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/labstack/echo/v5 v5.5.0 // indirect
 	github.com/oapi-codegen/runtime v1.10.0 // indirect

@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	cloudeng.io/algo v0.0.0-20261213005701-54057fd3561a
-	cloudeng.io/aws v0.0.0-20261211211349-08fbb3faa68f
+	cloudeng.io/aws v0.0.0-20261213174708-6377a556e96f
 	cloudeng.io/cmdutil v0.0.0-20261213005701-54057fd3561a
 	cloudeng.io/errors v0.0.14-0.20261211200254-402a023bdfa8
 	cloudeng.io/file v0.0.0-20261213005701-54057fd3561a
