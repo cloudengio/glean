@@ -3,10 +3,10 @@ module cloudeng.io/glean/gleancli
 go 1.27.4
 
 require (
-	cloudeng.io/aws v0.0.0-20261211211349-08fbb3faa68f
+	cloudeng.io/aws v0.0.0-20261213174708-6377a556e96f
 	cloudeng.io/cmdutil v0.0.0-20261213005701-54057fd3561a
 	cloudeng.io/errors v0.0.14-0.20261211200254-402a023bdfa8
-	cloudeng.io/file v0.0.0-20261211214813-2996018581fd
+	cloudeng.io/file v0.0.0-20261213005701-54057fd3561a
 	cloudeng.io/glean/crawlindex v0.0.0-20261210192043-5497e9eadebe
 	cloudeng.io/glean/extensions/benchling v0.0.0-20261210192043-5497e9eadebe
 	cloudeng.io/glean/extensions/biorxiv v0.0.0-20261210192043-5497e9eadebe
@@ -14,8 +14,8 @@ require (
 	cloudeng.io/glean/extensions/protocolsio v0.0.0-20261210192043-5497e9eadebe
 	cloudeng.io/glean/extensions/testcmd v0.0.0-20261210192043-5497e9eadebe
 	cloudeng.io/glean/gleansdk v0.0.0-20261210192043-5497e9eadebe
-	cloudeng.io/logging v0.0.0-20261211214813-2996018581fd
-	cloudeng.io/macos v0.0.0-20261211222122-c80e604f852a
+	cloudeng.io/logging v0.0.0-20261213005701-54057fd3561a
+	cloudeng.io/macos v0.0.0-20261213010633-378ecf6701d1
 	cloudeng.io/path v0.0.10-0.20261211200254-402a023bdfa8
 	cloudeng.io/security v0.0.0-20261213005701-54057fd3561a
 	cloudeng.io/sync v0.0.14-0.20261211200254-402a023bdfa8
@@ -28,10 +28,10 @@ require (
 	cloudeng.io/encoding v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/glean/gleanclientsdk v0.0.0-20261210192043-5497e9eadebe // indirect
 	cloudeng.io/net v0.0.0-20261213005701-54057fd3561a // indirect
-	cloudeng.io/os v0.0.0-20261211214813-2996018581fd // indirect
+	cloudeng.io/os v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/sys v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/text v0.0.16-0.20261211200254-402a023bdfa8 // indirect
-	cloudeng.io/types v0.0.0-20261211214813-2996018581fd // indirect
+	cloudeng.io/types v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/webapi/benchling v0.0.0-20240304015302-6256cc401d35 // indirect
 	cloudeng.io/webapi/biorxiv v0.0.0-20240304015302-6256cc401d35 // indirect
 	cloudeng.io/webapi/clients/benchling v0.0.0-20261207154434-839a8a2d9bd3 // indirect
@@ -60,21 +60,23 @@ require (
 	github.com/aws/smithy-go v1.30.0 // indirect
 	github.com/cloudengio/go-keychain v0.0.0-20261014235732-bd9bcf9f8cd6 // indirect
 	github.com/getkin/kin-openapi v0.154.0 // indirect
+	github.com/go-openapi/core/json v0.0.5 // indirect
 	github.com/go-openapi/errors v0.22.9 // indirect
+	github.com/go-openapi/go-yaml v0.0.5 // indirect
 	github.com/go-openapi/jsonpointer v1.0.4 // indirect
-	github.com/go-openapi/strfmt v0.27.5 // indirect
-	github.com/go-openapi/swag v0.29.3 // indirect
-	github.com/go-openapi/swag/cmdutils v0.29.3 // indirect
-	github.com/go-openapi/swag/conv v0.29.3 // indirect
-	github.com/go-openapi/swag/fileutils v0.29.3 // indirect
-	github.com/go-openapi/swag/jsonutils v0.29.3 // indirect
-	github.com/go-openapi/swag/loading v0.29.3 // indirect
-	github.com/go-openapi/swag/mangling v0.29.3 // indirect
-	github.com/go-openapi/swag/netutils v0.29.3 // indirect
-	github.com/go-openapi/swag/pools v0.29.3 // indirect
-	github.com/go-openapi/swag/stringutils v0.29.3 // indirect
-	github.com/go-openapi/swag/typeutils v0.29.3 // indirect
-	github.com/go-openapi/swag/yamlutils v0.29.3 // indirect
+	github.com/go-openapi/strfmt v0.28.0 // indirect
+	github.com/go-openapi/swag v0.30.0 // indirect
+	github.com/go-openapi/swag/cmdutils v0.30.0 // indirect
+	github.com/go-openapi/swag/conv v0.30.0 // indirect
+	github.com/go-openapi/swag/fileutils v0.30.0 // indirect
+	github.com/go-openapi/swag/jsonutils v0.30.0 // indirect
+	github.com/go-openapi/swag/loading v0.30.0 // indirect
+	github.com/go-openapi/swag/mangling v0.30.0 // indirect
+	github.com/go-openapi/swag/netutils v0.30.0 // indirect
+	github.com/go-openapi/swag/pools v0.30.0 // indirect
+	github.com/go-openapi/swag/stringutils v0.30.0 // indirect
+	github.com/go-openapi/swag/typeutils v0.30.0 // indirect
+	github.com/go-openapi/swag/yamlutils v0.30.0 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/labstack/echo/v4 v4.16.6 // indirect

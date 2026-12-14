@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	cloudeng.io/cmdutil v0.0.0-20261213005701-54057fd3561a
-	cloudeng.io/file v0.0.0-20261211214813-2996018581fd
+	cloudeng.io/file v0.0.0-20261213005701-54057fd3561a
 	cloudeng.io/glean/crawlindex v0.0.0-20261210192043-5497e9eadebe
 	cloudeng.io/glean/gleancli v0.0.0-20261210192043-5497e9eadebe
 	cloudeng.io/webapi/operations v0.0.0-20261207154434-839a8a2d9bd3
@@ -15,14 +15,14 @@ require (
 	cloudeng.io/aws v0.0.0-20261211211349-08fbb3faa68f // indirect
 	cloudeng.io/errors v0.0.14-0.20261211200254-402a023bdfa8 // indirect
 	cloudeng.io/glean/gleansdk v0.0.0-20261210192043-5497e9eadebe // indirect
-	cloudeng.io/logging v0.0.0-20261211214813-2996018581fd // indirect
+	cloudeng.io/logging v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/net v0.0.0-20261213005701-54057fd3561a // indirect
-	cloudeng.io/os v0.0.0-20261211214813-2996018581fd // indirect
+	cloudeng.io/os v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/path v0.0.10-0.20261211200254-402a023bdfa8 // indirect
 	cloudeng.io/sync v0.0.14-0.20261211200254-402a023bdfa8 // indirect
 	cloudeng.io/sys v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/text v0.0.16-0.20261211200254-402a023bdfa8 // indirect
-	cloudeng.io/types v0.0.0-20261211214813-2996018581fd // indirect
+	cloudeng.io/types v0.0.0-20261213005701-54057fd3561a // indirect
 	github.com/aws/smithy-go v1.30.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
