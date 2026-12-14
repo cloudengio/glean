@@ -1,6 +1,7 @@
 cloudeng.io/algo v0.0.0-20261213005701-54057fd3561a h1:VNyQUg722D8HmXqPudElCukhGuLTpXNKotGl661vZxU=
 cloudeng.io/algo v0.0.0-20261213005701-54057fd3561a/go.mod h1:N09rv/FG6DMPz5phIlsWmn8oEr9QM28pVGgqXJg8nxs=
 cloudeng.io/aws v0.0.0-20261213174708-6377a556e96f h1:q85RV25P+ueE+fZu+BoXgzXd9KxAqa2uslR8Oj8Ts44=
+cloudeng.io/aws v0.0.0-20261213174708-6377a556e96f/go.mod h1:zGWeoZ6V0G5ml2sfloH37A8qDDdI3vaKpvzEoO6EpTE=
 cloudeng.io/cmdutil v0.0.0-20261213005701-54057fd3561a h1:xqqt7dDN+Z7BjCmAV15MYe+nhLIupDuveNuF0y9BxN4=
 cloudeng.io/cmdutil v0.0.0-20261213005701-54057fd3561a/go.mod h1:/aOVzLVaeJmAkPD4yV3LjqvTQ/2ZOQ3Z6DE6YhlyW38=
 cloudeng.io/debug v0.0.0-20260527194618-4cb6d4558850 h1:gUar3YNqSdi+uvszdB44uBuutJnWWZX1lzAzlT/Y0IA=
@@ -9,12 +10,6 @@ cloudeng.io/errors v0.0.14-0.20261211200254-402a023bdfa8 h1:nW3JBKCn6KdiMYanrHzP
 cloudeng.io/errors v0.0.14-0.20261211200254-402a023bdfa8/go.mod h1:6TivTMjXopNNZ0eNsac9MfYij1WC6R0gJcsSIxcunIA=
 cloudeng.io/file v0.0.0-20261213005701-54057fd3561a h1:TU4JKElZnMdt5xX61kWA/Fi+njfM/SKPMQwUrv8rx3k=
 cloudeng.io/file v0.0.0-20261213005701-54057fd3561a/go.mod h1:nb709YPBZSWPLR5350QQFhyoSTOcKXi8h3379x1+O6s=
-cloudeng.io/glean/crawlindex v0.0.0-20261210192043-5497e9eadebe h1:q+o6PtRacv7wxH7fkUVv+gsUulmlPCtjOhL0PqnKzxk=
-cloudeng.io/glean/crawlindex v0.0.0-20261210192043-5497e9eadebe/go.mod h1:J8ouzXDBFLhXVJKi48gQmUxX4UqB4wmW5MzF045Oqg8=
-cloudeng.io/glean/gleancli v0.0.0-20261210192043-5497e9eadebe h1:5hCb+hCm5NoN6gbpXodUe45M+doiCh5joDpX1OPmrac=
-cloudeng.io/glean/gleancli v0.0.0-20261210192043-5497e9eadebe/go.mod h1:u2MiLfmFPcgJlemvPZnRr7u+RlxMfLMS6/lTZQtmJCU=
-cloudeng.io/glean/gleansdk v0.0.0-20261210192043-5497e9eadebe h1:gVvTHCSohy+fuG5ROMOyx8g2CqSxFClE6wsXLmeyk88=
-cloudeng.io/glean/gleansdk v0.0.0-20261210192043-5497e9eadebe/go.mod h1:sc5qQWKVmCW3IhVdH7sRNVtLkqAplFEqxHQ5q4dF+dg=
 cloudeng.io/logging v0.0.0-20261213005701-54057fd3561a h1:/V23u/VnEW+MrZl0PLbYR3s+5aK0Dih51LgX4FBnzL0=
 cloudeng.io/logging v0.0.0-20261213005701-54057fd3561a/go.mod h1:jMLEVhrVlzxya9df5e1q14kPxxOMnBxEejhV8QpMMKU=
 cloudeng.io/net v0.0.0-20261213005701-54057fd3561a h1:7AN+kjqssbUEEiAzY2fWV0ojXyYKqa+L5f3wK5m16VU=

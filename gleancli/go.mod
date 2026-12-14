@@ -32,13 +32,10 @@ require (
 	cloudeng.io/sys v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/text v0.0.16-0.20261211200254-402a023bdfa8 // indirect
 	cloudeng.io/types v0.0.0-20261213005701-54057fd3561a // indirect
-	cloudeng.io/webapi/benchling v0.0.0-20240304015302-6256cc401d35 // indirect
-	cloudeng.io/webapi/biorxiv v0.0.0-20240304015302-6256cc401d35 // indirect
 	cloudeng.io/webapi/clients/benchling v0.0.0-20261207154434-839a8a2d9bd3 // indirect
 	cloudeng.io/webapi/clients/biorxiv v0.0.0-20261207154434-839a8a2d9bd3 // indirect
 	cloudeng.io/webapi/clients/papersapp v0.0.0-20261207154434-839a8a2d9bd3 // indirect
 	cloudeng.io/webapi/clients/protocolsio v0.0.0-20261207154434-839a8a2d9bd3 // indirect
-	cloudeng.io/webapi/papersapp v0.0.0-20240304015302-6256cc401d35 // indirect
 	github.com/apapsch/go-jsonmerge/v2 v2.0.0 // indirect
 	github.com/aws/aws-sdk-go-v2 v1.49.1 // indirect
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.30 // indirect
@@ -59,7 +56,6 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sts v1.56.1 // indirect
 	github.com/aws/smithy-go v1.30.0 // indirect
 	github.com/cloudengio/go-keychain v0.0.0-20261014235732-bd9bcf9f8cd6 // indirect
-	github.com/getkin/kin-openapi v0.154.0 // indirect
 	github.com/go-openapi/core/json v0.0.5 // indirect
 	github.com/go-openapi/errors v0.22.9 // indirect
 	github.com/go-openapi/go-yaml v0.0.5 // indirect
@@ -79,19 +75,10 @@ require (
 	github.com/go-openapi/swag/yamlutils v0.30.0 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/labstack/echo/v4 v4.16.6 // indirect
 	github.com/labstack/echo/v5 v5.5.0 // indirect
-	github.com/labstack/gommon v0.5.0 // indirect
-	github.com/mattn/go-colorable v0.1.16 // indirect
-	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/oapi-codegen/runtime v1.10.0 // indirect
 	github.com/oklog/ulid/v2 v2.1.2 // indirect
-	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3 // indirect
-	github.com/valyala/bytebufferpool v1.0.0 // indirect
-	github.com/valyala/fasttemplate v1.2.2 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	go.yaml.in/yaml/v4 v4.0.0 // indirect
-	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
@@ -99,3 +86,19 @@ require (
 	golang.org/x/text v0.45.0 // indirect
 	howett.net/plist v1.0.1 // indirect
 )
+
+replace cloudeng.io/glean/gleansdk => ../gleansdk
+
+replace cloudeng.io/glean/extensions/benchling => ../extensions/benchling
+
+replace cloudeng.io/glean/extensions/biorxiv => ../extensions/biorxiv
+
+replace cloudeng.io/glean/extensions/papersapp => ../extensions/papersapp
+
+replace cloudeng.io/glean/crawlindex => ../crawlindex
+
+replace cloudeng.io/glean/gleanclientsdk => ../gleanclientsdk
+
+replace cloudeng.io/glean/extensions/protocolsio => ../extensions/protocolsio
+
+replace cloudeng.io/glean/extensions/testcmd => ../extensions/testcmd

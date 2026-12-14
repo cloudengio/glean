@@ -1,6 +1,6 @@
 module cloudeng.io/glean/extensions/papersapp
 
-go 1.27.0
+go 1.27.4
 
 require (
 	cloudeng.io/cmdutil v0.0.0-20261213005701-54057fd3561a
@@ -14,7 +14,6 @@ require (
 
 require (
 	cloudeng.io/algo v0.0.0-20261213005701-54057fd3561a // indirect
-	cloudeng.io/aws v0.0.0-20261213174708-6377a556e96f // indirect
 	cloudeng.io/errors v0.0.14-0.20261211200254-402a023bdfa8 // indirect
 	cloudeng.io/logging v0.0.0-20261213005701-54057fd3561a // indirect
 	cloudeng.io/net v0.0.0-20261213005701-54057fd3561a // indirect
@@ -52,3 +51,9 @@ require (
 	golang.org/x/text v0.45.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+replace cloudeng.io/glean/gleansdk => ../../gleansdk
+
+replace cloudeng.io/glean/gleancli => ../../gleancli
+
+replace cloudeng.io/glean/crawlindex => ../../crawlindex
