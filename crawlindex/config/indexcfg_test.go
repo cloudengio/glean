@@ -22,7 +22,7 @@ const bulkIndexSpec = `
 
 func TestBulkIndexConfig(t *testing.T) {
 	var index config.BulkIndex
-	if err := cmdyaml.ParseConfigString(bulkIndexSpec, &index); err != nil {
+	if err := cmdyaml.ParseConfigs(&index, []byte(bulkIndexSpec)); err != nil {
 		t.Fatal(err)
 	}
 
@@ -45,7 +45,7 @@ const incrementalIndexSpec = `
 
 func TestIncrementalIndexConfig(t *testing.T) {
 	var index config.IncrementalIndex
-	if err := cmdyaml.ParseConfigString(incrementalIndexSpec, &index); err != nil {
+	if err := cmdyaml.ParseConfigs(&index, []byte(incrementalIndexSpec)); err != nil {
 		t.Fatal(err)
 	}
 	if got, want := index.DeletionDelay, 48*time.Hour; got != want {
@@ -68,7 +68,7 @@ type bothIndices struct {
 
 func TestIndexModeSelection(t *testing.T) {
 	var index bothIndices
-	if err := cmdyaml.ParseConfigString(bulkOnly, &index); err != nil {
+	if err := cmdyaml.ParseConfigs(&index, []byte(bulkOnly)); err != nil {
 		t.Fatal(err)
 	}
 
@@ -88,7 +88,7 @@ func TestIndexModeSelection(t *testing.T) {
 	}
 
 	index = bothIndices{}
-	if err := cmdyaml.ParseConfigString(incrementalOnly, &index); err != nil {
+	if err := cmdyaml.ParseConfigs(&index, []byte(incrementalOnly)); err != nil {
 		t.Fatal(err)
 	}
 	if got, want := index.BulkIndex, (*config.BulkIndex)(nil); !reflect.DeepEqual(got, want) {

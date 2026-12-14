@@ -15,7 +15,7 @@ import (
 	"cloudeng.io/glean/crawlindex/crawl"
 	"cloudeng.io/glean/gleancli/extensions"
 	"cloudeng.io/logging/ctxlog"
-	"github.com/oasdiff/yaml"
+	"gopkg.in/yaml.v3"
 )
 
 const baseCommands = `name: gleancli
@@ -200,7 +200,7 @@ func (lf *LocalKeysAndLogging) RegisterGlobalFlags(cmdset *subcmd.CommandSetYAML
 }
 
 func (lf *LocalKeysAndLogging) InitContext(ctx context.Context) (context.Context, error) {
-	logger := lf.LoggingConfig().NewLoggerMust()
+	logger := lf.LoggingConfig().NewLoggerMust(nil)
 	ctx = ctxlog.WithLogger(ctx, logger.Logger)
 	ims := keys.NewInMemoryKeyStore()
 	lfs := localfs.New()

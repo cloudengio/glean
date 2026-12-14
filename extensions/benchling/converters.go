@@ -15,8 +15,8 @@ import (
 	"cloudeng.io/glean/crawlindex/config"
 	"cloudeng.io/glean/crawlindex/converters"
 	"cloudeng.io/glean/gleansdk"
-	"cloudeng.io/webapi/benchling"
-	"cloudeng.io/webapi/benchling/benchlingsdk"
+	"cloudeng.io/webapi/clients/benchling"
+	"cloudeng.io/webapi/clients/benchling/benchlingsdk"
 	"cloudeng.io/webapi/operations"
 )
 

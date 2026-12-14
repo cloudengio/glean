@@ -11,7 +11,7 @@ import (
 	"os"
 	"text/template"
 
-	"cloudeng.io/cmdutil/cmdexec"
+	"cloudeng.io/cmdutil/cmdrunner"
 	"cloudeng.io/cmdutil/subcmd"
 	"cloudeng.io/errors"
 	"cloudeng.io/sync/errgroup"
@@ -25,7 +25,7 @@ type T struct {
 	IndexStatsCommands   map[string][]string
 	TestCacheCommands    map[string][]string
 	AuthFiles            map[string]string
-	GlobalExecOpts       []cmdexec.Option
+	GlobalExecOpts       []cmdrunner.Option
 	DatasourceConfigFile string
 }
 
@@ -139,21 +139,24 @@ func (c *T) Spec() (string, []CommandSpec) {
 	}
 }
 
-func (c *T) NewRunnerOpts(datasource string, flags any) []cmdexec.Option {
-	opts := append([]cmdexec.Option{}, c.GlobalExecOpts...)
-	vars := TemplateVars{
-		DatasourceName:       datasource,
-		DatasourceConfigFile: c.DatasourceConfigFile,
-		Flags:                flags,
-	}
-	opts = append(opts,
-		cmdexec.WithTemplateFuncs(TemplateFuncs(c.AuthFiles)),
-		cmdexec.WithTemplateVars(vars))
-	return opts
+// NewExpander returns the Expander used for the commands of datasource.
+func (c *T) NewExpander(datasource string, flags any) *cmdrunner.Expander {
+	return cmdrunner.NewExpander(datasource,
+		cmdrunner.WithTemplateFuncs(TemplateFuncs(c.AuthFiles)),
+		cmdrunner.WithTemplateVars(TemplateVars{
+			DatasourceName:       datasource,
+			DatasourceConfigFile: c.DatasourceConfigFile,
+			Flags:                flags,
+		}))
 }
 
-func (c *T) NewRunner(datasource string, flags any) *cmdexec.Runner {
-	return cmdexec.New(datasource, c.NewRunnerOpts(datasource, flags)...)
+func (c *T) NewRunnerOpts(datasource string, flags any) []cmdrunner.Option {
+	opts := append([]cmdrunner.Option{}, c.GlobalExecOpts...)
+	return append(opts, cmdrunner.WithExpander(c.NewExpander(datasource, flags)))
+}
+
+func (c *T) NewRunner(datasource string, flags any) *cmdrunner.Chain {
+	return cmdrunner.New(c.NewRunnerOpts(datasource, flags)...)
 }
 
 // RunCommands runs the supplied commands for the specified datasource.
@@ -164,7 +167,10 @@ func (c *T) RunCommands(ctx context.Context, datasource string, flags any, cmdse
 		if !ok {
 			return fmt.Errorf("no commands for datasource: %v", datasource)
 		}
-		if err := c.NewRunner(datasource, flags).Run(ctx, cmds...); err != nil {
+		if len(cmds) == 0 {
+			return fmt.Errorf("no commands for %v", datasource)
+		}
+		if err := c.NewRunner(datasource, flags).Run(ctx, cmds[0], cmds[1:]...).Err(); err != nil {
 			return err
 		}
 	}
@@ -247,7 +253,7 @@ func (c *T) formatCommands(out io.Writer, cmds map[string][]string) error {
 		if len(cmd) == 0 {
 			continue
 		}
-		cl, err := c.NewRunner("", struct{}{}).ExpandCommandLine(cmd...)
+		cl, err := c.NewExpander("", struct{}{}).Expand(cmd...)
 		if err != nil {
 			return err
 		}

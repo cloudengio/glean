@@ -68,7 +68,7 @@ type T struct {
 	IndexStatsCommands   map[string][]string
 	TestCacheCommands    map[string][]string
 	AuthFiles            map[string]string
-	GlobalExecOpts       []cmdexec.Option
+	GlobalExecOpts       []cmdrunner.Option
 	DatasourceConfigFile string
 }
 ```
@@ -111,12 +111,18 @@ func (c *T) IndexingStats(ctx context.Context, values interface{}, args []string
 
 
 ```go
-func (c *T) NewRunner(datasource string, flags any) *cmdexec.Runner
+func (c *T) NewExpander(datasource string, flags any) *cmdrunner.Expander
+```
+NewExpander returns the Expander used for the commands of datasource.
+
+
+```go
+func (c *T) NewRunner(datasource string, flags any) *cmdrunner.Chain
 ```
 
 
 ```go
-func (c *T) NewRunnerOpts(datasource string, flags any) []cmdexec.Option
+func (c *T) NewRunnerOpts(datasource string, flags any) []cmdrunner.Option
 ```
 
 

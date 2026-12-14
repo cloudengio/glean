@@ -82,7 +82,7 @@ func DatasourceForName(ctx context.Context, filename string, name string) (Datas
 		return Datasource{}, fmt.Errorf("no datasource config file specified")
 	}
 	var cfg Datasources
-	if err := cmdyaml.ParseConfigFile(ctx, filename, &cfg); err != nil {
+	if err := cmdyaml.ParseConfigFiles(ctx, &cfg, filename); err != nil {
 		return Datasource{}, err
 	}
 	ds, ok := cfg.ConfigForName(name)

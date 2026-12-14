@@ -26,7 +26,7 @@ const convertersSpec = `
 
 func TestConverterCfg(t *testing.T) {
 	var converters config.Converters
-	if err := cmdyaml.ParseConfigString(convertersSpec, &converters); err != nil {
+	if err := cmdyaml.ParseConfigs(&converters, []byte(convertersSpec)); err != nil {
 		t.Fatal(err)
 	}
 	if got, want := len(converters), 1; got != want {

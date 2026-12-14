@@ -48,7 +48,7 @@ func NewIndexingClient(ctx context.Context, domain, tokenName string) (context.C
 		"domain": domain,
 	}
 	ctx = context.WithValue(ctx, gleansdk.ContextServerVariables, templateVars)
-	token, ok := apitokens.TokenFromContext(ctx, tokenName)
+	token, ok := apitokens.TokenFromContext(ctx, "", tokenName)
 	if !ok {
 		return ctx, nil, fmt.Errorf("no token found for name %q", tokenName)
 	}
@@ -61,7 +61,7 @@ func NewClient(ctx context.Context, domain, tokenName string) (context.Context, 
 		"domain": domain,
 	}
 	ctx = context.WithValue(ctx, gleansdk.ContextServerVariables, templateVars)
-	token, ok := apitokens.TokenFromContext(ctx, tokenName)
+	token, ok := apitokens.TokenFromContext(ctx, "", tokenName)
 	if !ok {
 		return ctx, nil, fmt.Errorf("no token found for name %q", tokenName)
 	}

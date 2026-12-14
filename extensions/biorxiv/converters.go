@@ -14,7 +14,7 @@ import (
 	"cloudeng.io/glean/crawlindex/config"
 	"cloudeng.io/glean/crawlindex/converters"
 	"cloudeng.io/glean/gleansdk"
-	"cloudeng.io/webapi/biorxiv"
+	"cloudeng.io/webapi/clients/biorxiv"
 )
 
 func NewDocumentConverter() converters.Document {
